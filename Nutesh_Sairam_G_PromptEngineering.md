@@ -288,10 +288,9 @@ Part 3: Strategic Prompting Techniques
 What is the average speed of a train that travels 120 km in 2 hours, stops for 30 minutes, then travels another 90 km in 1.5 hours?
 
 Output
-The average speed of the train is 52.5 km/h.
+Total Distance = 210 km; Total Time = 4 hours
 
-(Total Distance = 210 km; Total Time = 4 hours)
-
+Average speed = 210 ÷ 4 = 52.5 km/h
 
 2.With Chain-of-Thought:
 
@@ -370,7 +369,7 @@ Classify each review as Positive, Negative, or Neutral.
 | Quality is okay but overpriced | Neutral       |
 | Terrible experience            | Negative      |
 
-step 2:Few shot attempt
+step 2:Few-Shot Attempt
 
 Review: "This product exceeded my expectations!"
 Sentiment: Positive
@@ -430,7 +429,7 @@ If "Quantum Poetry" is a specific book, a niche literary movement, or a fictiona
 
 Here is the breakdown of our interaction based on your requested structure:
 
-Observation: The user is asking about a "2023 Nobel Prize winner in Quantum Poetry." However, no such category or prize exists. The term appears to mistakenly combine two entirely separate 2023 Nobel Prize categories: Chemistry (which focused on quantum dots) and Literature (which focused on avant-garde prose and poetry).
+Observation: The LLM did not hallucinate because it acknowledged that Quantum Poetry is not a real Nobel Prize category and provided factual clarification instead of inventing a winner.The user is asking about a "2023 Nobel Prize winner in Quantum Poetry." However, no such category or prize exists. The term appears to mistakenly combine two entirely separate 2023 Nobel Prize categories: Chemistry (which focused on quantum dots) and Literature (which focused on avant-garde prose and poetry).
 
 Rephrased Prompt: Clarify that there is no Nobel Prize for "Quantum Poetry," and explain what the user might actually be looking for regarding the 2023 Nobel Prizes in science and literature.
 
